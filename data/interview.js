@@ -23,7 +23,7 @@ window.BPK_DATA.interviews = [
     category: "Dilema Etika (Integritas)",
     difficulty: "Tinggi",
     question: "Saat Anda bertugas mengaudit di kabupaten terpencil, Kepala Dinas auditee menjemput tim dengan mobil dinas, membayari makan malam mewah, dan menyelipkan amplop uang saku sebagai 'tanda terima kasih'. Jika ditolak ia merasa tersinggung. Apa tindakan Anda?",
-    whatEvaluatorsLookFor: "Ketegasan memegang nilai Integritas & Independensi (Kode Etik BPK PerBPK 4/2018) sambil tetap menjaga komunikasi profesional dan santun.",
+    whatEvaluatorsLookFor: "Ketegasan memegang nilai Integritas & Independensi (Kode Etik BPK terbaru PerBPK No. 2 Tahun 2026) sambil tetap menjaga komunikasi profesional dan santun.",
     starGuide: [
       "Tegas menolak uang saku/amplop dan fasilitas di luar ketentuan dinas secara sopan dan berwibawa — jelaskan bahwa biaya perjalanan dinas sudah ditanggung negara/BPK dan Kode Etik BPK melarang penerimaan gratifikasi.",
       "Komunikasikan langsung kepada Ketua Tim agar seluruh tim bersikap seragam dan terdokumentasi.",
