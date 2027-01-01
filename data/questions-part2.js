@@ -793,5 +793,182 @@ window.BPK_DATA.packages.push(
         explanation: "Pembedaan klasik yang wajib luar kepala di CAT & Wawancara: BPK = Auditor Eksternal independen (mandat konstitusi UUD 1945 Pasal 23E), melapor ke DPR/DPD/DPRD. BPKP & Inspektorat (APIP) = Auditor Internal Pemerintah di bawah Presiden/Kepala Daerah."
       }
     ]
+  },
+
+  // =========================================================================
+  // PAKET 5: DRILL REMEDIAL PERSONAL #1 (BERDASARKAN RAPOR DIAGNOSTIK AWAL)
+  // =========================================================================
+  {
+    id: "pkg-remedial-1",
+    badge: "REMEDIAL PERSONAL #1",
+    category: "Remedial",
+    title: "Paket 5: Drill Remedial Khusus (Hasil Diagnostik #1)",
+    description: "12 soal terfokus untuk menambal seluruh titik lemah Rapor Diagnostik Awal: Pasal 23E–23F UUD 1945, TIU Silogisme & Berbalik Nilai, BPK & IIP, PBJ, UU 1 & 15/2004, SPKN, Opini, dan SAP Akrual.",
+    durationMinutes: 15,
+    type: "clinic",
+    questions: [
+      {
+        id: "rem1-01",
+        subtest: "TWK",
+        topic: "Pilar Negara (UUD 1945)",
+        prompt: "Dalam sistem ketatanegaraan Indonesia, setelah BPK menyelesaikan pemeriksaan atas pengelolaan dan tanggung jawab keuangan negara, Pasal 23E ayat (2) UUD NRI Tahun 1945 mewajibkan hasil pemeriksaan tersebut diserahkan kepada...",
+        options: [
+          "Presiden dan Menteri Keuangan",
+          "DPR, DPD, dan DPRD sesuai kewenangannya",
+          "Mahkamah Agung dan Kejaksaan Agung",
+          "Presiden, DPR, dan KPK",
+          "MPR dan Mahkamah Konstitusi"
+        ],
+        answer: 1,
+        explanation: "Pasal 23E ayat (2) UUD NRI 1945: Hasil pemeriksaan keuangan negara diserahkan kepada DPR, DPD, dan DPRD sesuai kewenangannya. Ingat juga Pasal 23F: Anggota BPK dipilih DPR, dengan pertimbangan DPD, dan diresmikan Presiden!"
+      },
+      {
+        id: "rem1-02",
+        subtest: "TIU",
+        topic: "Verbal - Silogisme",
+        prompt: "Semua peraturan menteri tidak boleh bertentangan dengan undang-undang. Sebagian aturan teknis pengadaan adalah peraturan menteri. Kesimpulan yang paling tepat adalah...",
+        options: [
+          "Semua aturan teknis pengadaan tidak boleh bertentangan dengan undang-undang",
+          "Sebagian aturan teknis pengadaan tidak boleh bertentangan dengan undang-undang",
+          "Sebagian undang-undang adalah peraturan menteri",
+          "Aturan teknis pengadaan yang bukan peraturan menteri boleh bertentangan dengan undang-undang",
+          "Semua peraturan menteri adalah aturan teknis pengadaan"
+        ],
+        answer: 1,
+        explanation: "Aturan emas Silogisme: Premis Universal (Semua) + Premis Partikular (Sebagian) → Kesimpulan Partikular (Sebagian). Jadi: 'Sebagian aturan teknis pengadaan tidak boleh bertentangan dengan undang-undang'."
+      },
+      {
+        id: "rem1-03",
+        subtest: "TIU",
+        topic: "Verbal - Silogisme (Jebakan Tengah)",
+        prompt: "Semua Pemeriksa BPK telah lulus pelatihan SPKN. Sebagian peserta pelatihan SPKN adalah akuntan publik. Kesimpulan yang PASTI benar adalah...",
+        options: [
+          "Sebagian Pemeriksa BPK adalah akuntan publik",
+          "Semua akuntan publik adalah Pemeriksa BPK",
+          "Sebagian akuntan publik bukan Pemeriksa BPK",
+          "Semua yang lulus pelatihan SPKN adalah Pemeriksa BPK",
+          "Tidak dapat disimpulkan hubungan pasti antara Pemeriksa BPK dan akuntan publik"
+        ],
+        answer: 4,
+        explanation: "Waspadai jebakan paling sering keluar di BKN! Semua A adalah B; Sebagian B adalah C → Himpunan C (akuntan publik) bisa saja seluruhnya berada di luar himpunan A (Pemeriksa BPK). Maka TIDAK DAPAT disimpulkan hubungan pasti antara A dan C!"
+      },
+      {
+        id: "rem1-04",
+        subtest: "TIU",
+        topic: "Numerik - Perbandingan Berbalik Nilai",
+        prompt: "Sebuah tim beranggotakan 8 orang pemeriksa dapat menyelesaikan telaah dokumen kontrak dalam waktu 9 hari. Jika pimpinan meminta telaah tersebut selesai dalam 6 hari, berapa orang TOTAL pemeriksa yang diperlukan?",
+        options: ["10 orang", "11 orang", "12 orang", "14 orang", "16 orang"],
+        answer: 2,
+        explanation: "Perbandingan Berbalik Nilai (hari turun → pemeriksa naik) → Kalikan LURUS! 8 × 9 = X × 6 → 72 = 6X → X = 12 orang total."
+      },
+      {
+        id: "rem1-05",
+        subtest: "TIU",
+        topic: "Numerik - Berbalik Nilai (Variasi Tambahan)",
+        prompt: "Audit arsip direncanakan selesai dalam 12 hari oleh 5 orang pemeriksa. Agar audit selesai dalam 10 hari, berapa orang TAMBAHAN pemeriksa yang harus ditugaskan?",
+        options: ["1 orang", "2 orang", "3 orang", "5 orang", "6 orang"],
+        answer: 0,
+        explanation: "Kalikan lurus dulu: 12 × 5 = 10 × X → 60 = 10X → X = 6 orang total. BACA TELITI pertanyaannya: yang ditanya adalah TAMBAHAN orang! Maka 6 - 5 = 1 orang tambahan."
+      },
+      {
+        id: "rem1-06",
+        subtest: "SKB Umum",
+        topic: "Sejarah & Kelembagaan BPK",
+        prompt: "Manakah pernyataan yang 100% BENAR mengenai sejarah kelahiran dan struktur BPK RI?",
+        options: [
+          "Mulai bekerja 17 Agustus 1945 di Jakarta dengan 7 orang anggota",
+          "Mulai bekerja 1 Januari 1947 di Magelang (Ketua pertama R. Soerasno) dan kini beranggotakan 9 orang dengan masa jabatan 5 tahun",
+          "Mulai bekerja 1 Januari 1947 di Yogyakarta dengan 5 orang anggota yang diangkat langsung Presiden",
+          "Dibentuk berdasarkan UU 17/2003 dengan perwakilan hanya di tingkat pusat",
+          "Anggota BPK dipilih oleh Presiden dengan persetujuan Mahkamah Agung"
+        ],
+        answer: 1,
+        explanation: "Kunci hafalan paket lengkap Kelembagaan BPK: Lahir lewat Penetapan Pemerintah 11/OEM (28 Des 1946), beroperasi 1 Jan 1947 di Magelang, Ketua pertama R. Soerasno, kini 9 anggota (UU 15/2006) masa jabatan 5 tahun (dapat dipilih kembali 1 kali)."
+      },
+      {
+        id: "rem1-07",
+        subtest: "SKB Umum",
+        topic: "Kode Etik & Budaya IIP",
+        prompt: "Seorang Pemeriksa Ahli Pertama BPK selalu menerapkan kehati-hatian profesional (due professional care), menguji kecukupan bukti sesuai SPKN, dan rutin meningkatkan kompetensinya di bidang audit. Sikap tersebut paling spesifik mencerminkan nilai dasar BPK yaitu...",
+        options: ["Integritas", "Independensi", "Profesionalisme", "Efisiensi", "Akuntabilitas Publik"],
+        answer: 2,
+        explanation: "Pembeda 3 nilai IIP (PerBPK 4/2018): Integritas = jujur & tolak suap/gratifikasi; Independensi = tidak memihak & bebas konflik kepentingan; PROFESIONALISME = kompeten, cermat (due professional care), & taat SPKN."
+      },
+      {
+        id: "rem1-08",
+        subtest: "SKB Umum",
+        topic: "PBJ & Matematika Dasar Audit",
+        prompt: "Suatu paket pengadaan alat kantor bernilai kontrak Rp400.000.000. Dalam audit fisik ditemukan 15% barang tidak dikirim oleh penyedia, namun pembayaran sudah cair 100%. Berapakah nilai kelebihan pembayaran dan batas maksimal metode Pengadaan Langsung barang dalam PBJ pemerintah?",
+        options: [
+          "Rp40.000.000 dan Rp100.000.000",
+          "Rp50.000.000 dan Rp200.000.000",
+          "Rp60.000.000 dan Rp200.000.000",
+          "Rp60.000.000 dan Rp500.000.000",
+          "Rp80.000.000 dan Rp200.000.000"
+        ],
+        answer: 2,
+        explanation: "Hitung cepat 15%: 10% dari Rp400 jt = Rp40 jt; 5%-nya = Rp20 jt → Total 15% = Rp60.000.000. Batas Pengadaan Langsung Barang/Konstruksi/Jasa Lainnya = maks. Rp200.000.000 (Jasa Konsultansi maks. Rp100.000.000)."
+      },
+      {
+        id: "rem1-09",
+        subtest: "SKB Khusus",
+        topic: "UU 1/2004 & UU 15/2004",
+        prompt: "Sesuai UU No. 1 Tahun 2004 dan UU No. 15 Tahun 2004, batas waktu maksimal Pemerintah Pusat menyampaikan LKPP Unaudited kepada BPK adalah ... setelah tahun anggaran berakhir, dan batas waktu pejabat menindaklanjuti rekomendasi LHP BPK adalah ... setelah LHP diterima.",
+        options: [
+          "2 bulan dan 30 hari",
+          "3 bulan dan 60 hari",
+          "3 bulan dan 30 hari",
+          "6 bulan dan 60 hari",
+          "2 bulan dan 60 hari"
+        ],
+        answer: 1,
+        explanation: "Hafalkan rantai waktunya: LKKL ke Menkeu (2 bln) → LKPP/LKPD Unaudited ke BPK (3 bln) → BPK audit & serahkan LHP (2 bln) → LK Audited ke DPR/DPRD (6 bln) → Tindak lanjut rekomendasi LHP (60 hari)!"
+      },
+      {
+        id: "rem1-10",
+        subtest: "SKB Khusus",
+        topic: "UU 15/2004 - 3 Jenis Pemeriksaan",
+        prompt: "BPK memeriksa program bantuan sosial di sebuah kementerian untuk menilai apakah pelaksanaannya telah ekonomis, efisien, dan mencapai sasaran secara efektif (3E). Jenis pemeriksaan ini beserta hasilnya menurut UU No. 15 Tahun 2004 adalah...",
+        options: [
+          "Pemeriksaan Keuangan — menghasilkan Opini WTP/WDP",
+          "Pemeriksaan Kinerja — menghasilkan temuan, simpulan, dan rekomendasi",
+          "Pemeriksaan Dengan Tujuan Tertentu — menghasilkan Opini",
+          "Pemeriksaan Investigatif — menghasilkan putusan pidana",
+          "Pemeriksaan Khusus — menghasilkan SKP2K"
+        ],
+        answer: 1,
+        explanation: "Aspek 3E (Ekonomi, Efisiensi, Efektivitas) = Pemeriksaan Kinerja! Ingat: HANYA Pemeriksaan Keuangan yang menghasilkan Opini. Pemeriksaan Kinerja menghasilkan temuan, simpulan, dan rekomendasi."
+      },
+      {
+        id: "rem1-11",
+        subtest: "SKB Khusus",
+        topic: "SPKN (PerBPK 1/2017) & Opini BPK",
+        prompt: "Standar yang mengatur cara pemeriksa menyusun perencanaan, menilai risiko, dan mengumpulkan bukti pemeriksaan yang cukup dan tepat dalam SPKN (Peraturan BPK No. 1 Tahun 2017) adalah..., sedangkan opini yang diberikan bila terdapat salah saji material DAN pervasif (merusak kewajaran seluruh laporan keuangan) adalah...",
+        options: [
+          "PSP 100 dan WDP",
+          "PSP 200 dan Tidak Wajar (TW)",
+          "PSP 200 dan TMP (Disclaimer)",
+          "PSP 300 dan Tidak Wajar (TW)",
+          "PSP 100 dan TMP (Disclaimer)"
+        ],
+        answer: 1,
+        explanation: "Analogi Hukum Acara SPKN: PSP 100 = syarat pemeriksanya (Umum); PSP 200 = pembuktian & pelaksanaan di lapangan; PSP 300 = pelaporan/LHP. Sedangkan salah saji material + PERVASIF = Tidak Wajar (TW / Adverse). (Jika pembatasan lingkup tak ada bukti = TMP)."
+      },
+      {
+        id: "rem1-12",
+        subtest: "SKB Khusus",
+        topic: "Dasar Akuntansi Pemerintahan (SAP PP 71/2010)",
+        prompt: "Pada tanggal 28 Desember 2026, sebuah kementerian telah menerima 100% hasil pekerjaan jasa perbaikan gedung beserta Berita Acara Serah Terima (BAST), namun surat pencairan dana (SP2D) baru terbit dan dibayar kas negara pada 5 Januari 2027. Berdasarkan SAP Berbasis Akrual (PP 71/2010), perlakuan yang benar per 31 Desember 2026 adalah...",
+        options: [
+          "Tidak dicatat di Neraca maupun Laporan Operasional karena kas belum keluar",
+          "Diakui sebagai Beban pada Laporan Operasional (LO) dan Utang/Kewajiban pada Neraca per 31 Desember 2026",
+          "Dicatat langsung sebagai Realisasi Belanja pada LRA tahun 2026",
+          "Dibatalkan karena melewati batas tahun anggaran",
+          "Dicatat sebagai Piutang Negara pada Neraca 2026"
+        ],
+        answer: 1,
+        explanation: "Analogi Hukum Perikatan untuk Basis Akrual: Begitu BAST diteken 28 Des 2026, hak penyedia & kewajiban negara SUDAH TIMBUL secara hukum meski kas baru cair Jan 2027! Maka per 31 Des 2026 wajib dicatat sebagai Beban (di LO) dan Utang Belanja/Kewajiban (di Neraca). (Di LRA belum dicatat karena LRA berbasis kas)."
+      }
+    ]
   }
 );
