@@ -1,0 +1,17 @@
+{
+  "name": "BPK Mentor AI 2027 — CPNS Pemeriksa Ahli Pertama",
+  "short_name": "BPK Mentor 2027",
+  "description": "Sistem belajar, modul micro-learning, simulasi CAT BKN, flashcard, dan latihan wawancara CPNS BPK RI 2027 khusus Sarjana Hukum.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#091830",
+  "theme_color": "#0f2547",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
