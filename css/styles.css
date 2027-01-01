@@ -894,6 +894,92 @@ body {
   font-size: 13.5px;
 }
 
+.shortcut-note {
+  background: var(--gold-100);
+  border-left: 4px solid var(--gold-500);
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-top: 8px;
+  font-size: 13.5px;
+  color: #3f3219;
+}
+
+/* === FIGURAL SVG QUESTION & OPTIONS === */
+.q-svg-wrap {
+  margin: 12px 0 18px;
+  padding: 14px;
+  background: #f8fafd;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-x: auto;
+}
+.q-svg-wrap svg {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.option-grid-svg {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 22px;
+}
+
+.option-svg-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 8px;
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  background: #fff;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+.option-svg-item:hover { border-color: var(--navy-700); background: #f8fbff; }
+.option-svg-item.selected {
+  border-color: var(--navy-800);
+  background: #eaf2ff;
+  box-shadow: 0 0 0 2px rgba(23, 54, 100, 0.18);
+}
+.option-svg-item svg {
+  width: 72px;
+  height: 72px;
+  display: block;
+}
+
+.review-svg-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+.review-svg-cell {
+  border: 1.5px solid var(--border);
+  border-radius: 10px;
+  padding: 8px 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  background: #fff;
+}
+.review-svg-cell.key { background: var(--green-soft); border-color: var(--green); }
+.review-svg-cell.user-wrong { background: var(--red-soft); border-color: var(--red); }
+.review-svg-cell svg { width: 64px; height: 64px; }
+
+@media (max-width: 640px) {
+  .option-grid-svg, .review-svg-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
 /* === FLASHCARDS === */
 .flashcard-stage {
   max-width: 720px;
