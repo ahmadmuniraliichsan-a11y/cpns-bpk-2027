@@ -230,6 +230,11 @@
     return lines.join("\n");
   }
 
+  function shareViaWhatsApp(text) {
+    const url = "https://wa.me/?text=" + encodeURIComponent(text);
+    window.open(url, "_blank", "noopener,noreferrer");
+  }
+
   function copyText(text, successMsg) {
     if (navigator.clipboard && navigator.clipboard.writeText) {
       navigator.clipboard.writeText(text).then(() => showToast(successMsg)).catch(() => fallbackCopy(text, successMsg));
@@ -957,7 +962,8 @@
       <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;flex-wrap:wrap;gap:10px;">
         <button class="btn btn-outline btn-sm" id="btnBackPkgList">← Kembali ke Daftar Paket</button>
         <div style="display:flex;gap:8px;flex-wrap:wrap;">
-          <button class="btn btn-gold btn-sm" id="btnCopyThisReport">📋 Salin Rapor Ini ke AI Mentor</button>
+          <button class="btn btn-success btn-sm" id="btnWaThisReport">📲 Kirim via WhatsApp</button>
+          <button class="btn btn-gold btn-sm" id="btnCopyThisReport">📋 Salin Rapor ke AI Mentor</button>
           <button class="btn btn-primary btn-sm" id="btnRetryPkg">🔁 Ulangi Paket Ini</button>
         </div>
       </div>
@@ -1048,6 +1054,8 @@
 
     document.getElementById("btnBackPkgList").onclick = () => { activeResultAttempt = null; renderTryout(el); };
     document.getElementById("btnRetryPkg").onclick = () => startExam(pkg.id);
+    document.getElementById("btnWaThisReport").onclick = () =>
+      shareViaWhatsApp(buildMentorReport(attempt));
     document.getElementById("btnCopyThisReport").onclick = () =>
       copyText(buildMentorReport(attempt), "Rapor Tryout disalin! Tempelkan ke chat AI Mentor untuk bedah soal.");
     document.getElementById("btnRevAll").onclick = () => { reviewOnlyWrong = false; renderExamResult(el, attempt); };
