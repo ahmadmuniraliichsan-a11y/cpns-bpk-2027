@@ -74,7 +74,7 @@ window.BPK_DATA.packages.push(
         id: "skb-05",
         subtest: "SKB Umum",
         topic: "Kode Etik BPK & Budaya IIP",
-        prompt: "Dalam Peraturan BPK No. 4 Tahun 2018 tentang Kode Etik BPK, sikap melaksanakan pemeriksaan dengan kehati-hatian profesional (due professional care), ketelitian, dan berpedoman pada SPKN merupakan pengejawantahan dari nilai dasar...",
+        prompt: "Dalam Kode Etik BPK (diperbarui melalui Peraturan BPK No. 2 Tahun 2026, menggantikan PerBPK No. 4/2018), sikap melaksanakan pemeriksaan dengan kehati-hatian profesional (due professional care), ketelitian, dan berpedoman pada SPKN merupakan pengejawantahan dari nilai dasar...",
         options: ["Integritas", "Independensi", "Profesionalisme", "Loyalitas", "Kepatutan"],
         answer: 2,
         explanation: "Hafalkan pembedanya: Integritas = jujur, utuh, tolak gratifikasi; Independensi = tidak memihak & bebas benturan kepentingan; Profesionalisme = kompeten, cermat/kehati-hatian profesional (due professional care), dan taat SPKN."
@@ -161,7 +161,7 @@ window.BPK_DATA.packages.push(
         id: "skb-12",
         subtest: "SKB Umum",
         topic: "Pengadaan Barang/Jasa (PBJ)",
-        prompt: "Tindakan Pejabat Pembuat Komitmen (PPK) memecah satu paket pekerjaan senilai Rp550.000.000 menjadi tiga paket masing-masing di bawah Rp200.000.000 dengan spesifikasi dan lokasi sama agar dapat ditunjuk lewat Pengadaan Langsung melanggar larangan PBJ karena...",
+        prompt: "Tindakan Pejabat Pembuat Komitmen (PPK) memecah satu paket pengadaan barang kantor senilai Rp550.000.000 menjadi tiga paket masing-masing di bawah Rp200.000.000 dengan spesifikasi dan lokasi sama agar dapat ditunjuk lewat Pengadaan Langsung melanggar larangan PBJ (Perpres 16/2018 jo. Perpres 46/2025) karena...",
         options: [
           "Memperlambat serapan anggaran akhir tahun",
           "Merupakan praktik pemecahan paket untuk menghindari tender/seleksi",
@@ -325,16 +325,16 @@ window.BPK_DATA.packages.push(
         id: "skb-24",
         subtest: "SKB Khusus",
         topic: "SPKN (PerBPK 1/2017)",
-        prompt: "Ketentuan mengenai perencanaan pemeriksaan, pemahaman entitas, penilaian risiko, serta pengumpulan bukti pemeriksaan yang cukup dan tepat diatur dalam SPKN (Peraturan BPK No. 1 Tahun 2017) pada bagian...",
+        prompt: "Ketentuan mengenai perencanaan pemeriksaan, pemahaman entitas, penilaian risiko, serta pengumpulan bukti pemeriksaan yang cukup dan tepat dalam Standar Pemeriksaan Keuangan Negara (SPKN — struktur PSP dan diperbarui dalam Peraturan BPK No. 1 Tahun 2026) termasuk bagian...",
         options: [
-          "PSP 100 — Standar Umum",
-          "PSP 200 — Standar Pelaksanaan Pemeriksaan",
-          "PSP 300 — Standar Pelaporan Pemeriksaan",
+          "Standar Umum (PSP 100)",
+          "Standar Pelaksanaan Pemeriksaan (PSP 200)",
+          "Standar Pelaporan Pemeriksaan (PSP 300)",
           "Lampiran Kode Etik",
           "Pedoman Manajemen SDM"
         ],
         answer: 1,
-        explanation: "PSP 200 mengatur Standar Pelaksanaan Pemeriksaan (perencanaan, perolehan bukti yang cukup & tepat, dan pengembangan temuan)."
+        explanation: "Standar Pelaksanaan Pemeriksaan (PSP 200, tetap menjadi inti pelaksanaan pada SPKN terbaru PerBPK No. 1 Tahun 2026) mengatur perencanaan, perolehan bukti yang cukup & tepat, serta pengembangan temuan."
       },
       {
         id: "skb-25",
@@ -892,7 +892,7 @@ window.BPK_DATA.packages.push(
         prompt: "Seorang Pemeriksa Ahli Pertama BPK selalu menerapkan kehati-hatian profesional (due professional care), menguji kecukupan bukti sesuai SPKN, dan rutin meningkatkan kompetensinya di bidang audit. Sikap tersebut paling spesifik mencerminkan nilai dasar BPK yaitu...",
         options: ["Integritas", "Independensi", "Profesionalisme", "Efisiensi", "Akuntabilitas Publik"],
         answer: 2,
-        explanation: "Pembeda 3 nilai IIP (PerBPK 4/2018): Integritas = jujur & tolak suap/gratifikasi; Independensi = tidak memihak & bebas konflik kepentingan; PROFESIONALISME = kompeten, cermat (due professional care), & taat SPKN."
+        explanation: "Pembeda 3 nilai IIP (diatur terbaru dalam PerBPK No. 2 Tahun 2026 tentang Kode Etik BPK): Integritas = jujur & tolak suap/gratifikasi; Independensi = tidak memihak & bebas konflik kepentingan; PROFESIONALISME = kompeten, cermat (due professional care), & taat SPKN."
       },
       {
         id: "rem1-08",
@@ -907,7 +907,7 @@ window.BPK_DATA.packages.push(
           "Rp80.000.000 dan Rp200.000.000"
         ],
         answer: 2,
-        explanation: "Hitung cepat 15%: 10% dari Rp400 jt = Rp40 jt; 5%-nya = Rp20 jt → Total 15% = Rp60.000.000. Batas Pengadaan Langsung Barang/Konstruksi/Jasa Lainnya = maks. Rp200.000.000 (Jasa Konsultansi maks. Rp100.000.000)."
+        explanation: "Hitung cepat 15%: 10% dari Rp400 jt = Rp40 jt; 5%-nya = Rp20 jt → Total 15% = Rp60.000.000. Sesuai Perpres No. 46 Tahun 2025 (update terbaru!), batas Pengadaan Langsung Barang/Jasa Lainnya maks. Rp200.000.000 (Pekerjaan Konstruksi maks. Rp400 juta; Jasa Konsultansi maks. Rp100 juta)."
       },
       {
         id: "rem1-09",
@@ -943,16 +943,16 @@ window.BPK_DATA.packages.push(
         id: "rem1-11",
         subtest: "SKB Khusus",
         topic: "SPKN (PerBPK 1/2017) & Opini BPK",
-        prompt: "Standar yang mengatur cara pemeriksa menyusun perencanaan, menilai risiko, dan mengumpulkan bukti pemeriksaan yang cukup dan tepat dalam SPKN (Peraturan BPK No. 1 Tahun 2017) adalah..., sedangkan opini yang diberikan bila terdapat salah saji material DAN pervasif (merusak kewajaran seluruh laporan keuangan) adalah...",
+        prompt: "Standar yang mengatur cara pemeriksa menyusun perencanaan, menilai risiko, dan mengumpulkan bukti pemeriksaan yang cukup dan tepat dalam SPKN (diperbarui melalui Peraturan BPK No. 1 Tahun 2026) adalah..., sedangkan opini yang diberikan bila terdapat salah saji material DAN pervasif (merusak kewajaran seluruh laporan keuangan) adalah...",
         options: [
-          "PSP 100 dan WDP",
-          "PSP 200 dan Tidak Wajar (TW)",
-          "PSP 200 dan TMP (Disclaimer)",
-          "PSP 300 dan Tidak Wajar (TW)",
-          "PSP 100 dan TMP (Disclaimer)"
+          "Standar Umum (PSP 100) dan WDP",
+          "Standar Pelaksanaan (PSP 200) dan Tidak Wajar (TW)",
+          "Standar Pelaksanaan (PSP 200) dan TMP (Disclaimer)",
+          "Standar Pelaporan (PSP 300) dan Tidak Wajar (TW)",
+          "Standar Umum (PSP 100) dan TMP (Disclaimer)"
         ],
         answer: 1,
-        explanation: "Analogi Hukum Acara SPKN: PSP 100 = syarat pemeriksanya (Umum); PSP 200 = pembuktian & pelaksanaan di lapangan; PSP 300 = pelaporan/LHP. Sedangkan salah saji material + PERVASIF = Tidak Wajar (TW / Adverse). (Jika pembatasan lingkup tak ada bukti = TMP)."
+        explanation: "Analogi Hukum Acara SPKN (PerBPK No. 1 Tahun 2026 pengganti PerBPK 1/2017): Standar Umum (PSP 100) = syarat pemeriksanya; Standar Pelaksanaan (PSP 200) = pembuktian & pelaksanaan di lapangan; Standar Pelaporan (PSP 300) = pelaporan/LHP. Sedangkan salah saji material + PERVASIF = Tidak Wajar (TW / Adverse)."
       },
       {
         id: "rem1-12",
