@@ -116,11 +116,11 @@ window.BPK_DATA.roadmap = [
   {
     week: 7,
     phase: "FASE 2 (FEB–MAR): SPRINT SKB CAT BPK (Target: 30 Mar–6 Apr 2027)",
-    title: "Minggu 7 (Awal Mar): SPKN (PerBPK 1/2017) & 4 Opini BPK",
-    focus: "Pengumuman SKD (1–7 Mar) + penguasaan PSP 100/200/300 & 4 Kriteria Opini",
+    title: "Minggu 7 (Awal Mar): SPKN Terbaru (PerBPK 1/2026) & 4 Opini BPK",
+    focus: "Pengumuman SKD (1–7 Mar) + penguasaan SPKN 2026 (Umum/Pelaksanaan/Pelaporan & 4 standar khusus) + 4 Kriteria Opini",
     color: "gold",
     tasks: [
-      { id: "w7t1", day: "Hari 1–2", text: "Baca Modul 5: Kerangka Konseptual SPKN, PSP 100 (Umum), PSP 200 (Pelaksanaan), PSP 300 (Pelaporan)" },
+      { id: "w7t1", day: "Hari 1–2", text: "Baca Modul 5: SPKN Terbaru (PerBPK 1/2026), Komite SPKN, 4 Standar Khusus, & esensi PSP 100/200/300" },
       { id: "w7t2", day: "Hari 3–4", text: "Kuasai 4 Kriteria Opini (SAP, Pengungkapan, Kepatuhan, SPI) & bedakan WTP/WDP/TW/TMP" },
       { id: "w7t3", day: "Hari 5–7", text: "Review Flashcard SPKN & minta kuis studi kasus opini kepada AI Mentor" }
     ]
