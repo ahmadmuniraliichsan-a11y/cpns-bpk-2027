@@ -262,7 +262,7 @@ window.BPK_DATA.packages.push(
         prompt: "Seorang pemeriksa BPK menolak ditugaskan memeriksa dinas yang dipimpin oleh kakak kandungnya sendiri demi menghindari konflik kepentingan. Sikap tersebut paling utama mencerminkan nilai dasar BPK yaitu...",
         options: ["Akuntabilitas", "Transparansi", "Independensi", "Efisiensi", "Responsivitas"],
         answer: 2,
-        explanation: "Nilai Dasar BPK adalah IIP (Integritas, Independensi, Profesionalisme). Menghindari benturan kepentingan (conflict of interest) agar tidak memihak dan tidak dipengaruhi pihak mana pun adalah inti dari INDEPENDENSI (PerBPK No. 4 Tahun 2018)."
+        explanation: "Nilai Dasar BPK adalah IIP (Integritas, Independensi, Profesionalisme). Menghindari benturan kepentingan (conflict of interest) agar tidak memihak dan tidak dipengaruhi pihak mana pun adalah inti dari INDEPENDENSI (diatur dalam Kode Etik BPK terbaru: PerBPK No. 2 Tahun 2026 yang menggantikan PerBPK No. 4/2018)."
       },
       {
         id: "d-19",
@@ -277,16 +277,16 @@ window.BPK_DATA.packages.push(
           "Ahli Pertama – Ahli Menengah – Ahli Madya – Ahli Utama"
         ],
         answer: 1,
-        explanation: "Berdasarkan PermenPANRB tentang Jabatan Fungsional Pemeriksa, 4 jenjang kategori keahlian adalah: Pemeriksa Ahli Pertama, Pemeriksa Ahli Muda, Pemeriksa Ahli Madya, dan Pemeriksa Ahli Utama."
+        explanation: "Berdasarkan PermenPANRB terbaru tentang Jabatan Fungsional Pemeriksa (PermenPANRB No. 13 Tahun 2025, menggantikan PermenPANRB No. 49/2018), 4 jenjang kategori keahlian adalah: Pemeriksa Ahli Pertama, Pemeriksa Ahli Muda, Pemeriksa Ahli Madya, dan Pemeriksa Ahli Utama."
       },
       {
         id: "d-20",
         subtest: "SKB Umum",
         topic: "Pengadaan Barang/Jasa (PBJ)",
-        prompt: "Dalam ketentuan Pengadaan Barang/Jasa Pemerintah (Perpres 16/2018 beserta perubahannya), batas nilai maksimal Pengadaan Langsung untuk pekerjaan Barang/Konstruksi/Jasa Lainnya adalah...",
-        options: ["Rp50.000.000", "Rp100.000.000", "Rp200.000.000", "Rp500.000.000", "Rp1.000.000.000"],
+        prompt: "Dalam ketentuan Pengadaan Barang/Jasa Pemerintah terbaru (Perpres No. 46 Tahun 2025 tentang Perubahan Kedua Perpres 16/2018), batas nilai maksimal Pengadaan Langsung untuk pengadaan Barang dan Jasa Lainnya adalah...",
+        options: ["Rp50.000.000", "Rp100.000.000", "Rp200.000.000", "Rp400.000.000", "Rp1.000.000.000"],
         answer: 2,
-        explanation: "Hafalkan pasangan angka PBJ ini: Pengadaan Langsung Barang/Konstruksi/Jasa Lainnya maksimal Rp200 juta, sedangkan Jasa Konsultansi maksimal Rp100 juta."
+        explanation: "Hafalkan 3 batas Pengadaan Langsung terbaru (Perpres No. 46 Tahun 2025): Barang & Jasa Lainnya maks. Rp200 juta, Pekerjaan Konstruksi maks. Rp400 juta (dipisah/naik!), dan Jasa Konsultansi maks. Rp100 juta."
       },
       {
         id: "d-21",
@@ -363,16 +363,16 @@ window.BPK_DATA.packages.push(
         id: "d-26",
         subtest: "SKB Khusus",
         topic: "SPKN (PerBPK 1/2017)",
-        prompt: "Dalam Standar Pemeriksaan Keuangan Negara (Peraturan BPK No. 1 Tahun 2017), ketentuan mengenai independensi, kompetensi pemeriksa, dan pengendalian mutu diatur dalam...",
+        prompt: "Dalam Standar Pemeriksaan Keuangan Negara (SPKN — struktur PSP 100/200/300 serta diperbarui dalam Peraturan BPK No. 1 Tahun 2026), ketentuan mengenai independensi, kompetensi pemeriksa, dan pengendalian mutu merupakan bagian dari...",
         options: [
-          "PSP 100 — Standar Umum",
-          "PSP 200 — Standar Pelaksanaan Pemeriksaan",
-          "PSP 300 — Standar Pelaporan Pemeriksaan",
-          "PSP 400 — Standar Tindak Lanjut",
+          "Standar Umum (PSP 100)",
+          "Standar Pelaksanaan Pemeriksaan (PSP 200)",
+          "Standar Pelaporan Pemeriksaan (PSP 300)",
+          "Standar Tindak Lanjut (PSP 400)",
           "Kerangka Anggaran BPK"
         ],
         answer: 0,
-        explanation: "Hafalkan 3 PSP SPKN 2017: PSP 100 = Standar Umum (orang & organisasi: etika, kompetensi, pengendalian mutu); PSP 200 = Standar Pelaksanaan (proses lapangan & bukti); PSP 300 = Standar Pelaporan (LHP)."
+        explanation: "Hafalkan 3 pilar SPKN (dikenal sebagai PSP 100/200/300 pada SPKN 2017 dan disempurnakan di SPKN terbaru PerBPK No. 1 Tahun 2026): Standar Umum (PSP 100) = etika, kompetensi, pengendalian mutu; Standar Pelaksanaan (PSP 200) = proses lapangan & bukti; Standar Pelaporan (PSP 300) = LHP."
       },
       {
         id: "d-27",
