@@ -399,5 +399,76 @@ window.BPK_DATA.modules = [
    - **R (Result):** Hasil terukur + pelajaran yang dipetik.`
       }
     ]
+  },
+  {
+    id: "mod-9",
+    code: "MODUL 09",
+    category: "SKD",
+    readTime: "12 Menit",
+    title: "⚡ Kitab Jalan Tikus & Trik Kilat SKD (< 30 Detik/Soal)",
+    subtitle: "Kumpulan cara cepat anti-ribet (referensi gaya drilling cepat CPNS) untuk Silogisme, Numerik, Figural, TWK HOTS, dan TKP Skor 5.",
+    keyTakeaways: [
+      "Di CAT BKN (110 soal / 100 menit), rata-rata waktu hanya 54 detik/soal — kunci skor > 420 bukan menghitung semua dari nol, melainkan menghemat waktu lewat trik eliminasi & pola cepat!",
+      "Hafalkan 4 rumus sakti TIU: Proyek Berhenti = (Pekerja × Berhenti) ÷ Sisa Hari Aktual, Kerja Bersama = (A×B)÷(A+B), Diskon Bertingkat = a + b - (a×b)/100, dan Kontraposisi (P → Q ≡ ~Q → ~P).",
+      "Untuk TIU Figural (gambar): JANGAN menatap seluruh gambar sekaligus! Kunci 1 elemen kecil saja (titik/panah) lalu lacak arah geraknya — 3 opsi salah langsung gugur dalam 8 detik!"
+    ],
+    sections: [
+      {
+        heading: "1. Jalan Tikus TIU Silogisme (Metode Coret & Tabel Sakti — 15 Detik)",
+        body: `Jangan baca berulang-ulang sampai pusing! Pakai 5 hukum baku ini:
+1. **Metode Coret Kata Kembar:**
+   - *Semua A adalah B* + *Semua B adalah C* → coret **B** → **Semua A adalah C**.
+   - *Semua A adalah B* + *Sebagian C adalah A* → coret **A** → **Sebagian C adalah B**.
+   - **Aturan Emas Kuantor:** \`Semua + Sebagian = Sebagian\`. Kalau salah satu premis ada kata *Sebagian/Ada/Beberapa*, kesimpulan **TIDAK BOLEH** pakai kata *Semua*!
+2. **Waspada Jebakan Tengah (Paling Sering Keluar!):**
+   - *Semua A adalah B* + *Sebagian B adalah C* → **TIDAK DAPAT DISIMPULKAN** hubungan A dan C! (Langsung cari opsi "tidak dapat disimpulkan" atau cek ekuivalensi yang aman).
+3. **Trik Kontraposisi (5 Detik!):**
+   - Kalimat \`Jika P maka Q\` **100% SAMA ARTINYA** dengan \`Jika TIDAK Q maka TIDAK P\` (\`~Q → ~P\`).
+   - *Contoh:* "Jika rajin latihan, maka lolos SKD" ≡ **"Jika tidak lolos SKD, maka tidak rajin latihan."**
+4. **Trik Negasi / Ingkaran Implikasi:**
+   - Ingkaran \`Jika P maka Q\` adalah **\`P DAN TIDAK Q\`** (buang kata *Jika...maka...*, ganti tengahnya dengan **dan tidak**!).`
+      },
+      {
+        heading: "2. Jalan Tikus TIU Numerik (Anti-Aljabar Panjang — 20 Detik)",
+        body: `1. **Rumus 3 Detik Soal Proyek Berhenti (Tambahan Pekerja):**
+   - \`Tambahan Pekerja = (Pekerja Awal × Lama Berhenti) ÷ Sisa Hari Aktual\`
+   - *Contoh:* 12 pekerja target 20 hari, sudah jalan 5 hari, berhenti 3 hari. Sisa hari aktual = \`20 - 5 - 3 = 12 hari\`. Tambahan = \`(12 × 3) ÷ 12 = 3 orang!\` Selesai dalam 3 detik!
+2. **Rumus Cepat Kerja Bersama 2 Orang:**
+   - \`Waktu Bersama = (A × B) ÷ (A + B)\` (*Kali bagi Tambah!*). Contoh: 6 jam & 3 jam → \`(6×3)÷(6+3) = 18÷9 = 2 jam\`.
+3. **Trik Angka Ekor (Satuan) untuk Hitungan Besar:**
+   - Diminta menghitung \`247 × 13 + 186\`? Cek ekornya saja dulu: \`7 × 3 = 21 (ekor 1)\`, lalu \`1 + 6 = ekor 7\`. Kalau cuma 1 pilihan jawaban yang berakhiran **7**, langsung klik tanpa hitung total!
+4. **Trik Diskon Bertingkat (a% + b%):**
+   - \`Diskon Total = a + b - (a × b) / 100\`. Contoh: diskon 20% + 10% = \`20 + 10 - 2 = 28%\` (jadi bayar **72%**!).
+5. **Tabel Pecahan Istimewa Wajib Hafal:**
+   - \`12,5% = 1/8\` | \`37,5% = 3/8\` | \`62,5% = 5/8\` | \`87,5% = 7/8\`
+   - \`16,67% = 1/6\` | \`33,33% = 1/3\` | \`66,67% = 2/3\` | \`20% = 1/5\` | \`25% = 1/4\`.
+6. **Perbandingan Kuantitatif (X vs Y):**
+   - Jangan dihitung penuh! Sederhanakan pecahan kiri & kanan, atau bagi kedua ruas dengan bilangan positif yang sama sampai langsung kelihatan mana yang lebih besar.`
+      },
+      {
+        heading: "3. Jalan Tikus TIU Deret & Figural Bergambar (10–20 Detik)",
+        body: `- **Urutan Cek Deret Angka (Maks. 15 Detik):**
+  1. Cek selisih tetangga (tetap / bertambah beraturan / kali 2).
+  2. Jika naik-turun aneh → langsung curigai **2 larik (lompat 1 angka)** atau **3 larik (lompat 2 angka)**!
+  3. Jika angka melonjak tajam → cek **perkalian / kuadrat / Fibonacci** (jumlah 2 suku sebelumnya).
+- **Trik "Fokus 1 Elemen" untuk TIU Figural (Gambar):**
+  1. **Serial Gambar:** Pilih **1 objek paling mencolok** saja (misal titik hitam atau arah jarum panah). Cek apakah ia berputar **searah jarum jam (CW)** atau **berlawanan (CCW)** sebesar 45°/90°. Coret opsi yang posisinya salah — biasanya langsung tersisa 1 jawaban!
+  2. **Ketidaksamaan (Cari 1 Gambar Beda):** Cek 3 hal berurutan: (a) **Jumlah elemen/sisi**, (b) **Rotasi vs Pencerminan** (4 gambar adalah hasil putaran benda yang sama, sedangkan 1 gambar adalah hasil *cerminan/terbalik*!), (c) **Warna/arsiran** (hitam-putih).
+  3. **Analogi Gambar (A : B = C : ?):** Rumuskan perubahan dari A ke B dalam 1 frasa pendek (misal: *"putar 90° kanan + warna dibalik"*), lalu terapkan persis pada C.`
+      },
+      {
+        heading: "4. Jalan Tikus TWK HOTS & TKP Skor 5 (Baca Cepat!)",
+        body: `- **TWK (Teks Panjang 1 Paragraf):**
+  1. **Lompat langsung ke kalimat terakhir (pertanyaannya)** dulu, baru pindai kata kunci di paragraf!
+  2. Kamus Cepat Pembeda 4 Pilar Soal TWK:
+     - **Nasionalisme:** persatuan, cinta produk/budaya bangsa, rela berkorban untuk kepentingan umum di atas golongan.
+     - **Bela Negara:** menjaga kedaulatan/keutuhan NKRI, cegah ancaman non-militer (hoaks/siber), taat pajak, pengabdian sesuai profesi (menjaga rahasia negara).
+     - **Integritas:** jujur, tolak gratifikasi/suap/nepotisme, konsisten pada aturan walau tak diawasi.
+     - **Pilar Negara:** pasal UUD 1945, pengamalan butir Pancasila (Sila 1–5), NKRI, Bhinneka Tunggal Ika.
+- **TKP (Wajib Skor 5 — Jangan Ada Kosong!):**
+  - Gunakan **Teknik Coret 3 Opsi Sampah** dalam 10 detik: langsung buang opsi yang (a) **melanggar SOP demi kasihan**, (b) **marah/menyalahkan orang**, (c) **pasif/diam/lempar ke rekan lain**.
+  - Dari 2 opsi tersisa (biasanya skor 4 vs 5), pilih opsi yang **paling komprehensif (proaktif + solutif + taat aturan + memberi dampak positif bagi tim/publik)**.`
+      }
+    ]
   }
 ];
