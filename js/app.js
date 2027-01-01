@@ -118,9 +118,9 @@
   const viewMeta = {
     dashboard: ["Beranda & Analitik Persiapan", "Terkalibrasi Pengumuman Resmi CPNS Pelaksana BPK TA 2026 (Pelaksanaan Jan–Apr 2027)"],
     roadmap: ["Roadmap 12 Minggu (30–60 Menit/Hari)", "Jadwal Sprint SKD (Feb 2027) → SKB CAT (Mar–Apr 2027) → SKB Tambahan BPK"],
-    modules: ["Perpustakaan Modul Micro-Learning", "8 Modul Padat Khusus Sarjana Hukum — Baca 15 Menit per Sesi"],
-    tryout: ["Simulasi CAT BKN & Klinik Soal", "Latihan Ber-Timer Autentik BKN + Pembahasan Mendalam Mentor Senior"],
-    flashcards: ["Flashcard Hafalan Aktif (Spaced Repetition)", "40 Kartu Inti: UU Keuangan Negara, SPKN, Opini, IIP, SAP, & Rumus Cepat TIU"],
+    modules: ["Perpustakaan Modul Micro-Learning", "9 Modul Padat Khusus Sarjana Hukum + Kitab Jalan Tikus SKD"],
+    tryout: ["Simulasi CAT BKN & Klinik Soal", "Latihan Ber-Timer Autentik BKN + Figural SVG + Cara Kilat Mentor Senior"],
+    flashcards: ["Flashcard Hafalan Aktif (Spaced Repetition)", "48 Kartu Inti: UU Keuangan, SPKN 2026, PBJ 2025, & Jalan Tikus SKD"],
     interview: ["Simulator Wawancara User & Dilema Etika IIP", "12 Skenario Wajib Keluar + Kerangka STAR & Red Flags Penguji BPK"]
   };
 
@@ -831,19 +831,36 @@
             <span style="font-size:13px;font-weight:700;color:var(--navy-900);">Soal ${currentIdx + 1} dari ${pkg.questions.length}</span>
           </div>
           <div class="q-prompt">${escapeHtml(q.prompt)}</div>
+          ${q.svg ? `<div class="q-svg-wrap">${q.svg}</div>` : ""}
 
-          <div class="option-list">
-            ${q.options
-              .map((opt, idx) => {
-                const selected = answers[q.id] === idx;
-                return `
-                  <button class="option-item ${selected ? "selected" : ""}" data-opt-idx="${idx}">
-                    <span class="option-letter">${letters[idx]}</span>
-                    <span>${escapeHtml(opt)}</span>
-                  </button>`;
-              })
-              .join("")}
-          </div>
+          ${
+            Array.isArray(q.optionSvgs)
+              ? `<div class="option-grid-svg">
+                  ${q.optionSvgs
+                    .map((svgStr, idx) => {
+                      const selected = answers[q.id] === idx;
+                      return `
+                        <button class="option-svg-item ${selected ? "selected" : ""}" data-opt-idx="${idx}">
+                          <span class="option-letter">${letters[idx]}</span>
+                          ${svgStr}
+                          <span style="font-size:11.5px;color:var(--text-muted);text-align:center;">${escapeHtml(q.options[idx])}</span>
+                        </button>`;
+                    })
+                    .join("")}
+                </div>`
+              : `<div class="option-list">
+                  ${q.options
+                    .map((opt, idx) => {
+                      const selected = answers[q.id] === idx;
+                      return `
+                        <button class="option-item ${selected ? "selected" : ""}" data-opt-idx="${idx}">
+                          <span class="option-letter">${letters[idx]}</span>
+                          <span>${escapeHtml(opt)}</span>
+                        </button>`;
+                    })
+                    .join("")}
+                </div>`
+          }
 
           <div class="cat-controls">
             <div style="display:flex;gap:8px;flex-wrap:wrap;">
@@ -1026,23 +1043,46 @@
                       </span>
                     </div>
                     <p style="font-size:14.5px;font-weight:600;margin-bottom:10px;">${escapeHtml(q.prompt)}</p>
-                    <div style="display:flex;flex-direction:column;gap:5px;font-size:13.5px;">
-                      ${q.options
-                        .map((opt, idx) => {
-                          const isKey = idx === q.answer;
-                          const isUser = idx === picked;
-                          let bg = "transparent";
-                          if (isKey) bg = "var(--green-soft)";
-                          else if (isUser && !isKey) bg = "var(--red-soft)";
-                          const tkpTag = isTkp ? ` <strong>[Skor ${q.scores[idx]}]</strong>` : "";
-                          return `<div style="padding:6px 10px;border-radius:6px;background:${bg};">
-                            <strong>${letters[idx]}.</strong> ${escapeHtml(opt)}${tkpTag}
-                            ${isKey ? ' <span style="color:var(--green);font-weight:700;">← Kunci Optimal</span>' : ""}
-                            ${isUser && !isKey ? ' <span style="color:var(--red);font-weight:700;">← Jawaban Anda</span>' : ""}
-                          </div>`;
-                        })
-                        .join("")}
-                    </div>
+                    ${q.svg ? `<div class="q-svg-wrap">${q.svg}</div>` : ""}
+                    ${
+                      Array.isArray(q.optionSvgs)
+                        ? `<div class="review-svg-grid">
+                            ${q.optionSvgs
+                              .map((svgStr, idx) => {
+                                const isKey = idx === q.answer;
+                                const isUser = idx === picked;
+                                const cls = isKey ? "key" : isUser && !isKey ? "user-wrong" : "";
+                                return `<div class="review-svg-cell ${cls}">
+                                  <strong>${letters[idx]}${isKey ? " ✓" : isUser ? " ✗" : ""}</strong>
+                                  ${svgStr}
+                                  <span style="font-size:11px;text-align:center;">${escapeHtml(q.options[idx])}</span>
+                                </div>`;
+                              })
+                              .join("")}
+                          </div>`
+                        : `<div style="display:flex;flex-direction:column;gap:5px;font-size:13.5px;">
+                            ${q.options
+                              .map((opt, idx) => {
+                                const isKey = idx === q.answer;
+                                const isUser = idx === picked;
+                                let bg = "transparent";
+                                if (isKey) bg = "var(--green-soft)";
+                                else if (isUser && !isKey) bg = "var(--red-soft)";
+                                const tkpTag = isTkp ? ` <strong>[Skor ${q.scores[idx]}]</strong>` : "";
+                                return `<div style="padding:6px 10px;border-radius:6px;background:${bg};">
+                                  <strong>${letters[idx]}.</strong> ${escapeHtml(opt)}${tkpTag}
+                                  ${isKey ? ' <span style="color:var(--green);font-weight:700;">← Kunci Optimal</span>' : ""}
+                                  ${isUser && !isKey ? ' <span style="color:var(--red);font-weight:700;">← Jawaban Anda</span>' : ""}
+                                </div>`;
+                              })
+                              .join("")}
+                          </div>`
+                    }
+                    ${
+                      q.shortcut
+                        ? `<div class="shortcut-note"><strong>⚡ Cara Kilat / Jalan Tikus:</strong> ${escapeHtml(q.shortcut)}</div>`
+                        : ""
+                    }
                     <div class="mentor-note">
                       <strong>💡 Pembahasan Mentor Senior:</strong> ${escapeHtml(q.explanation)}
                     </div>
