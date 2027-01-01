@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0f2547" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" type="image/svg+xml" href="icon.svg" />
+  <title>BPK Mentor AI 2027 — Sistem Persiapan CPNS Pemeriksa Ahli Pertama (S.H.)</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Sidebar Navigasi -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <div class="brand-emblem">BPK</div>
+        <div>
+          <div class="brand-title">BPK Mentor AI</div>
+          <div class="brand-sub">Pemeriksa Ahli Pertama • S.H.</div>
+        </div>
+      </div>
+
+      <nav class="nav-list" id="navList">
+        <button class="nav-btn active" data-view="dashboard">
+          <span class="nav-icon">📊</span>
+          <span>Beranda & Analitik</span>
+        </button>
+        <button class="nav-btn" data-view="roadmap">
+          <span class="nav-icon">🗺️</span>
+          <span>Roadmap 12 Minggu</span>
+        </button>
+        <button class="nav-btn" data-view="modules">
+          <span class="nav-icon">📚</span>
+          <span>Modul Belajar (8)</span>
+        </button>
+        <button class="nav-btn" data-view="tryout">
+          <span class="nav-icon">🖥️</span>
+          <span>Simulasi CAT BKN</span>
+        </button>
+        <button class="nav-btn" data-view="flashcards">
+          <span class="nav-icon">⚡</span>
+          <span>Flashcard Hafalan</span>
+        </button>
+        <button class="nav-btn" data-view="interview">
+          <span class="nav-icon">🎙️</span>
+          <span>Wawancara & Etika IIP</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="sidebar-pill">Ritme: 30–60 Menit/Hari</div>
+        <div class="utility-row">
+          <button class="btn-ghost btn-sm" id="btnExportData" title="Simpan cadangan progres ke file JSON">Backup Data</button>
+          <button class="btn-ghost btn-sm" id="btnImportData" title="Pulihkan progres dari file JSON">Pulihkan</button>
+          <input type="file" id="importFileInput" accept=".json" hidden />
+        </div>
+      </div>
+    </aside>
+
+    <!-- Konten Utama -->
+    <main class="main-content">
+      <header class="topbar">
+        <div class="topbar-left">
+          <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Buka Menu">☰</button>
+          <div>
+            <h1 class="page-heading" id="pageTitle">Beranda & Analitik Persiapan</h1>
+            <p class="page-subheading" id="pageSubtitle">Terkalibrasi Pengumuman Resmi CPNS Pelaksana BPK TA 2026 (Pelaksanaan Jan–Apr 2027)</p>
+          </div>
+        </div>
+        <div class="topbar-actions">
+          <button class="btn btn-gold btn-sm" id="btnCopyMentorReport">📋 Salin Rapor ke AI Mentor</button>
+        </div>
+      </header>
+
+      <div class="view-container" id="viewContainer">
+        <!-- Dirender dinamis oleh js/app.js -->
+      </div>
+    </main>
+  </div>
+
+  <div class="sidebar-backdrop" id="sidebarBackdrop"></div>
+
+  <!-- Navigasi Bawah Khusus HP -->
+  <nav class="mobile-bottom-nav" id="mobileBottomNav" aria-label="Navigasi Mobile">
+    <button class="mb-btn active" data-view="dashboard"><span>📊</span><small>Beranda</small></button>
+    <button class="mb-btn" data-view="roadmap"><span>🗺️</span><small>Jadwal</small></button>
+    <button class="mb-btn" data-view="modules"><span>📚</span><small>Modul</small></button>
+    <button class="mb-btn" data-view="tryout"><span>🖥️</span><small>CAT</small></button>
+    <button class="mb-btn" data-view="flashcards"><span>⚡</span><small>Kartu</small></button>
+    <button class="mb-btn" data-view="interview"><span>🎙️</span><small>Wawancara</small></button>
+  </nav>
+
+  <!-- Toast Notifikasi -->
+  <div class="toast" id="toast"></div>
+
+  <!-- Data & Engine (Classic Scripts agar langsung berjalan offline via file:// tanpa CORS!) -->
+  <script src="data/roadmap.js"></script>
+  <script src="data/modules.js"></script>
+  <script src="data/questions-part1.js"></script>
+  <script src="data/questions-part2.js"></script>
+  <script src="data/flashcards.js"></script>
+  <script src="data/interview.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
