@@ -99,7 +99,7 @@ window.BPK_DATA.modules = [
     keyTakeaways: [
       "BPK lahir berdasarkan Penetapan Pemerintah No. 11/OEM tanggal 28 Desember 1946 dan mulai beroperasi 1 Januari 1947 di Magelang (Ketua pertama: R. Soerasno).",
       "Landasan konstitusi: UUD 1945 Bab VIIIA Pasal 23E, 23F, dan 23G — BPK bersifat bebas dan mandiri, satu-satunya lembaga pemeriksa eksternal keuangan negara.",
-      "Nilai Dasar BPK adalah IIP: Integritas, Independensi, dan Profesionalisme (diatur dalam Kode Etik BPK — Peraturan BPK No. 4 Tahun 2018)."
+      "Nilai Dasar BPK adalah IIP: Integritas, Independensi, dan Profesionalisme (diatur dalam Kode Etik BPK terbaru — Peraturan BPK No. 2 Tahun 2026 yang menggantikan PerBPK No. 4 Tahun 2018)."
     ],
     sections: [
       {
@@ -125,8 +125,8 @@ window.BPK_DATA.modules = [
   8. Menilai dan/atau menetapkan jumlah kerugian negara yang diakibatkan perbuatan melawan hukum (sengaja/lalai) oleh bendahara, pengelola BUMN/BUMD, dan lembaga lain.`
       },
       {
-        heading: "3. Kode Etik & Nilai Dasar BPK (IIP — Peraturan BPK No. 4 Tahun 2018)",
-        body: `Ini adalah **jantung karakter seorang Pemeriksa BPK** (sering keluar di SKB CAT sekaligus Wawancara!):
+        heading: "3. Kode Etik & Nilai Dasar BPK (IIP — Peraturan BPK No. 2 Tahun 2026)",
+        body: `Ini adalah **jantung karakter seorang Pemeriksa BPK** (sering keluar di SKB CAT sekaligus Wawancara!). Peraturan BPK No. 2 Tahun 2026 menggantikan PerBPK No. 4/2018 dan mengikat Anggota BPK, Pemeriksa, serta Pelaksana BPK Lainnya:
 1. **Integritas:** Mutu, sifat, atau keadaan yang menunjukkan kesatuan utuh sehingga memiliki potensi dan kemampuan yang memancarkan kewibawaan dan kejujuran. *Wujud nyata:* jujur, tegas menolak suap/gratifikasi/fasilitas dari auditee, memegang teguh rahasia jabatan.
 2. **Independensi:** Sikap dan tindakan dalam melaksanakan pemeriksaan untuk **tidak memihak** kepada siapa pun dan **tidak dipengaruhi** oleh siapa pun. *Wujud nyata:* bebas dari benturan kepentingan (*conflict of interest*), menjaga jarak profesional dengan entitas terperiksa, melaporkan jika ada hubungan keluarga dengan pejabat auditee.
 3. **Profesionalisme:** Kemampuan, keahlian, dan komitmen profesi dalam menjalankan tugas disertai kehati-hatian (*due professional care*), ketelitian, dan kecermatan, serta berpedoman pada SPKN dan peraturan perundang-undangan.
@@ -134,8 +134,8 @@ window.BPK_DATA.modules = [
 *Catatan:* Penegakan Kode Etik BPK dilaksanakan oleh **Majelis Kehormatan Kode Etik (MKKE)** BPK.`
       },
       {
-        heading: "4. Jabatan Fungsional Pemeriksa (PermenPANRB No. 49 Tahun 2018)",
-        body: `Pemeriksa adalah PNS yang diberi tugas, tanggung jawab, wewenang, dan hak secara penuh untuk melaksanakan pemeriksaan pengelolaan dan tanggung jawab keuangan negara.
+        heading: "4. Jabatan Fungsional Pemeriksa (PermenPANRB No. 13 Tahun 2025)",
+        body: `Diatur terbaru dalam **PermenPANRB No. 13 Tahun 2025** (menggantikan PermenPANRB No. 49/2018), Pemeriksa adalah PNS dalam rumpun akuntan dan anggaran yang diberi tugas, tanggung jawab, wewenang, dan hak secara penuh untuk melaksanakan pemeriksaan serta analisis/dukungan pemeriksaan keuangan negara.
 - Jenjang Jabatan Fungsional Pemeriksa (Kategori Keahlian): **Ahli Pertama** (Gol. III/a–III/b) → **Ahli Muda** → **Ahli Madya** → **Ahli Utama**.
 - **Tugas utama Pemeriksa Ahli Pertama:** melaksanakan prosedur pemeriksaan sesuai Program Pemeriksaan (P2), mengumpulkan & menganalisis bukti pemeriksaan, menyusun Kertas Kerja Pemeriksaan (KKP), serta membantu penyusunan konsep temuan pemeriksaan di bawah supervisi Ketua Tim.`
       }
@@ -202,21 +202,25 @@ window.BPK_DATA.modules = [
     code: "MODUL 05",
     category: "SKB Khusus",
     readTime: "14 Menit",
-    title: "SPKN (Peraturan BPK No. 1/2017) & Kriteria Opini BPK",
-    subtitle: "Menguasai pedoman kerja wajib pemeriksa: Kerangka Konseptual, PSP 100/200/300, dan 4 jenis opini.",
+    title: "SPKN Terbaru (Peraturan BPK No. 1/2026) & Kriteria Opini BPK",
+    subtitle: "Menguasai pedoman kerja wajib pemeriksa: SPKN 2026 (pengganti SPKN 2017), 3 pilar standar, 4 standar khusus, dan 4 jenis opini.",
     keyTakeaways: [
-      "SPKN terbaru ditetapkan melalui Peraturan BPK Nomor 1 Tahun 2017 (menggantikan SPKN 2007), selaras dengan standar internasional ISSAI.",
-      "Struktur SPKN: Kerangka Konseptual + 3 Pernyataan Standar Pemeriksaan (PSP 100 Standar Umum, PSP 200 Standar Pelaksanaan, PSP 300 Standar Pelaporan).",
+      "SPKN terbaru ditetapkan melalui Peraturan BPK Nomor 1 Tahun 2026 (menggantikan PerBPK No. 1 Tahun 2017), selaras standar global IFPP/ISSAI/ISA, memperkuat manajemen mutu, serta membentuk Komite SPKN.",
+      "SPKN mencakup Standar Umum, Standar Pelaksanaan, Standar Pelaporan (dikenal dalam struktur PSP 100/200/300 pada SPKN 2017) serta 4 standar khusus jenis pemeriksaan: Keuangan, Kinerja, PDTT Kepatuhan, dan PDTT Investigatif.",
       "Opini BPK (WTP, WDP, TW, TMP) ditetapkan berdasarkan 4 kriteria: Kesesuaian SAP, Kecukupan Pengungkapan, Kepatuhan terhadap Perundang-undangan, dan Efektivitas SPI."
     ],
     sections: [
       {
-        heading: "1. Mengapa SPKN Begitu Penting di Ujian SKB?",
-        body: `Jika bagi hakim ada hukum acara, maka bagi Pemeriksa BPK "hukum acara"-nya adalah **Standar Pemeriksaan Keuangan Negara (SPKN)** berdasarkan **Peraturan BPK No. 1 Tahun 2017**. SPKN berlaku wajib bagi BPK, akuntan publik yang bekerja untuk dan atas nama BPK, serta menjadi acuan bagi APIP (Inspektorat/BPKP).`
+        heading: "1. Pembaruan Krusial: SPKN 2026 (Peraturan BPK No. 1 Tahun 2026)",
+        body: `Jika bagi hakim ada hukum acara, maka bagi Pemeriksa BPK "hukum acara"-nya adalah **Standar Pemeriksaan Keuangan Negara (SPKN)**. Perhatian khusus untuk CPNS BPK TA 2026/2027: BPK telah menerbitkan **Peraturan BPK No. 1 Tahun 2026 tentang SPKN** yang **menggantikan PerBPK No. 1 Tahun 2017**!
+- **3 Pilar Pembaruan SPKN 2026:** (1) Penyesuaian standar global (IFPP, ISSAI, ISA), (2) Penguatan manajemen mutu di tingkat lembaga maupun penugasan, dan (3) Peningkatan manfaat hasil pemeriksaan.
+- **Komite SPKN:** Dibentuk (terdiri atas Dewan Konsultatif & unsur pendukung) untuk mengevaluasi dan mengembangkan penerapan SPKN.
+- **4 Standar Khusus Jenis Pemeriksaan:** (1) Standar Pemeriksaan Keuangan, (2) Standar Pemeriksaan Kinerja, (3) Standar PDTT Kepatuhan, dan (4) Standar PDTT Investigatif.
+- SPKN berlaku wajib bagi BPK, akuntan publik yang bekerja untuk dan atas nama BPK, serta menjadi acuan bagi APIP (Inspektorat/BPKP).`
       },
       {
-        heading: "2. Tiga Pilar Pernyataan Standar Pemeriksaan (PSP)",
-        body: `Hafalkan pembagian 3 PSP ini karena sangat sering diujikan secara terbalik-balik:
+        heading: "2. Inti Standar Umum, Pelaksanaan, dan Pelaporan (Esensi PSP 100/200/300)",
+        body: `Baik pada struktur SPKN 2017 (PSP 100/200/300) maupun penyempurnaannya di SPKN 2026, kuasai pembagian 3 pilar utama standar ini agar siap menghadapi variasi soal BKN:
 - **PSP 100 — Standar Umum (Fokus pada ORANG & ORGANISASI Pemeriksa):**
   - Etika (Integritas, Independensi, Profesionalisme) & Skeptisisme Profesional.
   - Kompetensi (pendidikan, keahlian, pengalaman, pelatihan berkelanjutan) & Pertimbangan Profesional (*professional judgment*).
@@ -337,15 +341,16 @@ window.BPK_DATA.modules = [
   - Jangka waktu pelunasan melalui SKTJM paling lama **24 bulan** (khusus bukan bendahara).`
       },
       {
-        heading: "3. Pengetahuan Umum Pengadaan Barang/Jasa (PBJ) Pemerintah",
-        body: `Belanja modal & barang adalah objek audit paling rawan temuan BPK. Pahami poin kunci Perpres PBJ (Perpres 16/2018 jo. Perpres 12/2021 & perubahannya):
+        heading: "3. Pengetahuan Umum Pengadaan Barang/Jasa (PBJ) Pemerintah (Update Perpres No. 46 Tahun 2025!)",
+        body: `Belanja modal & barang adalah objek audit paling rawan temuan BPK. Pahami pembaruan penting pada **Perpres No. 46 Tahun 2025** (Perubahan Kedua atas Perpres 16/2018):
 - **7 Prinsip PBJ:** Efisien, Efektif, Transparan, Terbuka, Bersaing, Adil, dan Akuntabel.
-- **Metode Pemilihan Penyedia Barang/Konstruksi/Jasa Lainnya:**
-  - *E-Purchasing* (Katalog Elektronik)
-  - *Pengadaan Langsung:* nilai maksimal **Rp200 juta** (untuk Jasa Konsultansi maksimal **Rp100 juta**).
-  - *Penunjukan Langsung:* kondisi tertentu (darurat, penyedia tunggal, rahasia negara, dll.).
-  - *Tender Cepat* & *Tender* (umum).
-- **Denda Keterlambatan:** Dikenakan sebesar **1‰ (satu permil / 0,1%) per hari** dari harga kontrak atau bagian kontrak yang terlambat.
+- **Batas Nilai Pengadaan Langsung (HATI-HATI UPDATE 2025!):**
+  - **Barang & Jasa Lainnya:** paling banyak **Rp200 juta**.
+  - **Pekerjaan Konstruksi:** dipisah/naik menjadi paling banyak **Rp400 juta**! *(Sering jadi soal jebakan update regulasi!).*
+  - **Jasa Konsultansi:** paling banyak **Rp100 juta**.
+  - *Catatan:* Pengadaan Langsung di atas **Rp50 juta** wajib melalui aplikasi sistem pengadaan elektronik (SPSE) transaksional.
+- **Metode Pemilihan Lainnya:** *E-Purchasing* (Katalog Elektronik), *Penunjukan Langsung* (kondisi tertentu/darurat/penyedia tunggal), *Tender Cepat*, & *Tender*.
+- **Denda Keterlambatan:** Sebesar **1‰ (satu permil / 0,1%) per hari** dari harga kontrak atau bagian kontrak yang terlambat (**tidak termasuk PPN**).
 - **Temuan Khas Audit PBJ:** Kekurangan volume fisik pekerjaan, spesifikasi barang tidak sesuai kontrak, kemahalan harga (mark-up HPS), jaminan pelaksanaan/uang muka tidak sah, dan pemecahan paket untuk menghindari tender.`
       },
       {
